@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #344e41;
+  --color-primary-light: #4a6b5a;
+  --color-primary-dark: #24362d;
+  --color-secondary: #d97745;
+  --color-secondary-light: #e09268;
+  --color-accent: #e8b86d;
+  --color-cream: #f7f1e8;
+  --color-cream-dark: #ebe3d6;
+  --color-surface: #ffffff;
+  --color-ink: #252525;
+  --color-muted: #6b6560;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-urdu: 'Noto Nastaliq Urdu', 'DM Sans', sans-serif;
+  --shadow-soft: 0 8px 30px rgba(36, 54, 45, 0.08);
+  --shadow-card: 0 4px 20px rgba(36, 54, 45, 0.06);
+  --radius-card: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(232, 184, 109, 0.18), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(217, 119, 69, 0.12), transparent),
+    var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.urdu {
+  font-family: var(--font-urdu);
+  line-height: 2;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4b8a8;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
